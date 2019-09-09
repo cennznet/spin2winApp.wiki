@@ -1,0 +1,1 @@
+This doc will introduce how to construct you React Native project before connecting with contract.
