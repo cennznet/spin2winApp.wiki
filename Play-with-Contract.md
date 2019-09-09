@@ -1,5 +1,5 @@
 
-This doc will have an introduce on how to connect with contract in you own DApp.
+This doc will have an introduction on how to connect with contract in you own DApp.
 
 #### 1. Build and deploy the contract
 You can follow this doc to Build and deploy the contract: [spin2win](https://cennznetdocs.com/CENNZNet/tutorials/spin2win.md).
